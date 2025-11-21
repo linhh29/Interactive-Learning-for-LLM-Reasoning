@@ -1,5 +1,6 @@
 ## Interactive Learning for LLM Reasoning
 [![Framework: PyTorch](https://img.shields.io/badge/Framework-PyTorch-orange.svg)](https://pytorch.org/) 
+[![Paper: Arxiv](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.26306) 
 
 <p align="center">
   <img src="method.png"/ width="1200">
